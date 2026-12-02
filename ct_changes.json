@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:35Z",
+ "generated": "2026-12-02T15:11Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -47,6 +47,74 @@
    },
    "updated": "2026-11-30",
    "seen": "2026-12-01"
+  },
+  {
+   "nct": "NCT03539536",
+   "title": "Study of Telisotuzumab Vedotin (ABBV-399) in Participants With Previously Treated c-Met+ Non-Small Cell Lung Cancer",
+   "diff": {
+    "status": [
+     "ACTIVE_NOT_RECRUITING",
+     "COMPLETED"
+    ],
+    "primary_completion": [
+     "2026-07",
+     "2026-11-02"
+    ],
+    "completion": [
+     "2026-08",
+     "2026-11-02"
+    ]
+   },
+   "updated": "2026-12-02",
+   "seen": "2026-12-02"
+  },
+  {
+   "nct": "NCT03173248",
+   "title": "Study of AG-120 (Ivosidenib) vs. Placebo in Combination With Azacitidine in Participants With Previously Untreated Acute Myeloid Leukemia With an IDH1 Mutation",
+   "diff": {
+    "completion": [
+     "2026-06-30",
+     "2027-06-30"
+    ]
+   },
+   "updated": "2026-12-01",
+   "seen": "2026-12-02"
+  },
+  {
+   "nct": "NCT03765918",
+   "title": "Study of Pembrolizumab Given Prior to Surgery and in Combination With Radiotherapy Given Post-surgery for Advanced Head and Neck Squamous Cell Carcinoma (MK-3475-689)",
+   "diff": {
+    "completion": [
+     "2026-11-17",
+     "2027-05-25"
+    ]
+   },
+   "updated": "2026-12-02",
+   "seen": "2026-12-02"
+  },
+  {
+   "nct": "NCT04700124",
+   "title": "Perioperative Enfortumab Vedotin (EV) Plus Pembrolizumab (MK-3475) Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible Muscle Invasive Bladder Cancer (MIBC) (MK-3475-B15/ KEYNOTE-B15 / EV-304)",
+   "diff": {
+    "has_results": [
+     false,
+     true
+    ]
+   },
+   "updated": "2026-12-01",
+   "seen": "2026-12-02"
+  },
+  {
+   "nct": "NCT06319820",
+   "title": "A Study to Evaluate TAR-210 Versus Single Agent Intravesical Cancer Treatment in Participants With Bladder Cancer",
+   "diff": {
+    "completion": [
+     "2032-12-31",
+     "2029-11-20"
+    ]
+   },
+   "updated": "2026-12-01",
+   "seen": "2026-12-02"
   }
  ]
 }
