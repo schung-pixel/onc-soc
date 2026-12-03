@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:11Z",
+ "generated": "2026-12-03T19:41Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -115,6 +115,58 @@
    },
    "updated": "2026-12-01",
    "seen": "2026-12-02"
+  },
+  {
+   "nct": "NCT02864992",
+   "title": "Tepotinib Phase II in NSCLC Harboring MET Alterations (VISION)",
+   "diff": {
+    "completion": [
+     "2026-08-31",
+     "2026-12-30"
+    ]
+   },
+   "updated": "2026-12-03",
+   "seen": "2026-12-03"
+  },
+  {
+   "nct": "NCT03974022",
+   "title": "Assessing an Oral EGFR Inhibitor, Sunvozertinib in Patients Who Have Advanced Non-small Cell Lung Cancer With EGFR or HER2 Mutation (WU-KONG1)",
+   "diff": {
+    "completion": [
+     "2026-12",
+     "2027-06"
+    ]
+   },
+   "updated": "2026-12-03",
+   "seen": "2026-12-03"
+  },
+  {
+   "nct": "NCT05870319",
+   "title": "A Phase III Study of SKB264 for EGFR Mutant NSCLC Patients",
+   "diff": {
+    "completion": [
+     "2026-09-30",
+     "2027-12-31"
+    ]
+   },
+   "updated": "2026-12-03",
+   "seen": "2026-12-03"
+  },
+  {
+   "nct": "NCT05239728",
+   "title": "A Study of Belzutifan (MK-6482) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Clear Cell Renal Cell Carcinoma Post Nephrectomy (MK-6482-022)",
+   "diff": {
+    "primary_completion": [
+     "2026-10-28",
+     "2025-08-23"
+    ],
+    "enrollment": [
+     1800,
+     1841
+    ]
+   },
+   "updated": "2026-12-03",
+   "seen": "2026-12-03"
   }
  ]
 }

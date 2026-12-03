@@ -58,19 +58,19 @@
   "Small Cell Lung Cancer": "1.2027",
   "Soft Tissue Sarcoma": "5.2026",
   "Squamous Cell Skin Cancer": "1.2027",
-  "Systemic Light Chain Amyloidosis": "1.2027",
+  "Systemic Light Chain Amyloidosis": "2.2027",
   "Systemic Mastocytosis": "3.2026",
   "T-Cell Lymphomas": "1.2027",
   "Testicular Cancer": "1.2027",
   "Thymomas and Thymic Carcinomas": "1.2027",
   "Thyroid Carcinoma": "2.2026",
-  "Uterine Neoplasms": "3.2026",
+  "Uterine Neoplasms": "1.2027",
   "Vaginal Cancer": "1.2027",
   "Vulvar Cancer": "1.2027",
   "Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma": "1.2027",
   "Wilms Tumor (Nephroblastoma)": "1.2026"
  },
- "generated": "2026-12-02T15:11Z",
+ "generated": "2026-12-03T19:41Z",
  "changes": [
   {
    "guideline": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
@@ -83,6 +83,18 @@
    "from": "2.2026",
    "to": "1.2027",
    "seen": "2026-12-02"
+  },
+  {
+   "guideline": "Systemic Light Chain Amyloidosis",
+   "from": "1.2027",
+   "to": "2.2027",
+   "seen": "2026-12-03"
+  },
+  {
+   "guideline": "Uterine Neoplasms",
+   "from": "3.2026",
+   "to": "1.2027",
+   "seen": "2026-12-03"
   }
  ]
 }
