@@ -24,10 +24,10 @@
   "Gastrointestinal Stromal Tumors": "1.2026",
   "Gestational Trophoblastic Neoplasia": "1.2027",
   "Hairy Cell Leukemia": "2.2027",
-  "Head and Neck Cancers": "2.2026",
+  "Head and Neck Cancers": "3.2026",
   "Hepatocellular Carcinoma": "2.2026",
   "Histiocytic Neoplasms": "4.2026",
-  "Hodgkin Lymphoma": "2.2026",
+  "Hodgkin Lymphoma": "1.2027",
   "Kaposi Sarcoma": "2.2027",
   "Kidney Cancer": "2.2027",
   "Melanoma: Cutaneous": "3.2026",
@@ -41,7 +41,7 @@
   "Myeloproliferative Neoplasms": "3.2026",
   "Neuroblastoma": "2.2026",
   "Neuroendocrine and Adrenal Tumors": "2.2026",
-  "Non-Small Cell Lung Cancer": "1.2027",
+  "Non-Small Cell Lung Cancer": "2.2027",
   "Occult Primary": "1.2027",
   "Ovarian Cancer/Fallopian Tube Cancer/Primary Peritoneal Cancer": "4.2026",
   "Pancreatic Adenocarcinoma": "4.2026",
@@ -63,14 +63,14 @@
   "T-Cell Lymphomas": "1.2027",
   "Testicular Cancer": "1.2027",
   "Thymomas and Thymic Carcinomas": "1.2027",
-  "Thyroid Carcinoma": "2.2026",
+  "Thyroid Carcinoma": "3.2026",
   "Uterine Neoplasms": "1.2027",
   "Vaginal Cancer": "1.2027",
   "Vulvar Cancer": "1.2027",
   "Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma": "1.2027",
   "Wilms Tumor (Nephroblastoma)": "1.2026"
  },
- "generated": "2026-12-03T19:41Z",
+ "generated": "2026-12-05T01:04Z",
  "changes": [
   {
    "guideline": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
@@ -95,6 +95,30 @@
    "from": "3.2026",
    "to": "1.2027",
    "seen": "2026-12-03"
+  },
+  {
+   "guideline": "Head and Neck Cancers",
+   "from": "2.2026",
+   "to": "3.2026",
+   "seen": "2026-12-05"
+  },
+  {
+   "guideline": "Hodgkin Lymphoma",
+   "from": "2.2026",
+   "to": "1.2027",
+   "seen": "2026-12-05"
+  },
+  {
+   "guideline": "Non-Small Cell Lung Cancer",
+   "from": "1.2027",
+   "to": "2.2027",
+   "seen": "2026-12-05"
+  },
+  {
+   "guideline": "Thyroid Carcinoma",
+   "from": "2.2026",
+   "to": "3.2026",
+   "seen": "2026-12-05"
   }
  ]
 }

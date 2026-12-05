@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:41Z",
+ "generated": "2026-12-05T01:04Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -167,6 +167,22 @@
    },
    "updated": "2026-12-03",
    "seen": "2026-12-03"
+  },
+  {
+   "nct": "NCT06084936",
+   "title": "A Study to Evaluate Glofitamab as a Single Agent vs. Investigator's Choice in Participants With Relapsed/Refractory Mantle Cell Lymphoma",
+   "diff": {
+    "primary_completion": [
+     "2027-08-31",
+     "2028-03-17"
+    ],
+    "completion": [
+     "2028-03-31",
+     "2028-12-29"
+    ]
+   },
+   "updated": "2026-12-04",
+   "seen": "2026-12-05"
   }
  ]
 }
