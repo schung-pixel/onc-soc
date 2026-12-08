@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:23Z",
+ "generated": "2026-12-08T06:08Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -183,6 +183,38 @@
    },
    "updated": "2026-12-04",
    "seen": "2026-12-05"
+  },
+  {
+   "nct": "NCT04067336",
+   "title": "First in Human Study of Ziftomenib in Relapsed or Refractory Acute Myeloid Leukemia",
+   "diff": {
+    "primary_completion": [
+     "2028-10-16",
+     "2026-10-14"
+    ],
+    "completion": [
+     "2028-10-16",
+     "2028-07"
+    ]
+   },
+   "updated": "2026-12-07",
+   "seen": "2026-12-08"
+  },
+  {
+   "nct": "NCT04656652",
+   "title": "Study of DS-1062a Versus Docetaxel in Previously Treated Advanced or Metastatic Non-small Cell Lung Cancer With or Without Actionable Genomic Alterations (TROPION-LUNG01)",
+   "diff": {
+    "status": [
+     "ACTIVE_NOT_RECRUITING",
+     "COMPLETED"
+    ],
+    "completion": [
+     "2027-02-15",
+     "2026-10-29"
+    ]
+   },
+   "updated": "2026-12-07",
+   "seen": "2026-12-08"
   }
  ]
 }
