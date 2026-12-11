@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:42Z",
+ "generated": "2026-12-11T09:18Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -215,6 +215,22 @@
    },
    "updated": "2026-12-07",
    "seen": "2026-12-08"
+  },
+  {
+   "nct": "NCT06881784",
+   "title": "Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ],
+    "enrollment": [
+     590,
+     635
+    ]
+   },
+   "updated": "2026-12-10",
+   "seen": "2026-12-11"
   }
  ]
 }
