@@ -44,7 +44,7 @@
   "Non-Small Cell Lung Cancer": "2.2027",
   "Occult Primary": "1.2027",
   "Ovarian Cancer/Fallopian Tube Cancer/Primary Peritoneal Cancer": "4.2026",
-  "Pancreatic Adenocarcinoma": "4.2026",
+  "Pancreatic Adenocarcinoma": "1.2027",
   "Pediatric Acute Lymphoblastic Leukemia": "1.2027",
   "Pediatric Aggressive Mature B-Cell Lymphomas": "1.2026",
   "Pediatric Bone Sarcoma": "1.2027",
@@ -70,7 +70,7 @@
   "Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma": "1.2027",
   "Wilms Tumor (Nephroblastoma)": "1.2026"
  },
- "generated": "2026-12-11T09:18Z",
+ "generated": "2026-12-12T09:45Z",
  "changes": [
   {
    "guideline": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
@@ -137,6 +137,12 @@
    "from": "1.2027",
    "to": "2.2027",
    "seen": "2026-12-08"
+  },
+  {
+   "guideline": "Pancreatic Adenocarcinoma",
+   "from": "4.2026",
+   "to": "1.2027",
+   "seen": "2026-12-12"
   }
  ]
 }

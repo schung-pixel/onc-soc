@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:18Z",
+ "generated": "2026-12-12T09:45Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -231,6 +231,62 @@
    },
    "updated": "2026-12-10",
    "seen": "2026-12-11"
+  },
+  {
+   "nct": "NCT04185883",
+   "title": "Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101)",
+   "diff": {
+    "primary_completion": [
+     "2026-12-17",
+     "2027-06-30"
+    ],
+    "completion": [
+     "2027-12-05",
+     "2028-12-05"
+    ]
+   },
+   "updated": "2026-12-11",
+   "seen": "2026-12-12"
+  },
+  {
+   "nct": "NCT05464030",
+   "title": "Anti-CEACAM5 ADC M9140 in Advanced Solid Tumors (PROCEADE-CRC-01)",
+   "diff": {
+    "primary_completion": [
+     "2026-10-23",
+     "2027-02-25"
+    ],
+    "completion": [
+     "2026-10-23",
+     "2027-02-25"
+    ]
+   },
+   "updated": "2026-12-11",
+   "seen": "2026-12-12"
+  },
+  {
+   "nct": "NCT06479135",
+   "title": "A Phase 3 Study in Myelofibrosis of Navtemadlin vs Placebo as Add-on Therapy to Ruxolitinib in Suboptimal Responders ( POIESIS )",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ],
+    "primary_completion": [
+     "2026-12-31",
+     "2027-09-10"
+    ],
+    "completion": [
+     "2028-12-31",
+     "2029-03-26"
+    ],
+    "enrollment": [
+     600,
+     748
+    ]
+   },
+   "updated": "2026-12-11",
+   "seen": "2026-12-12"
   }
  ]
 }
