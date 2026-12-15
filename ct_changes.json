@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:02Z",
+ "generated": "2026-12-15T14:10Z",
  "baseline": false,
  "tracked": 754,
  "not_found": [],
@@ -287,6 +287,102 @@
    },
    "updated": "2026-12-11",
    "seen": "2026-12-12"
+  },
+  {
+   "nct": "NCT03043872",
+   "title": "Durvalumab ± Tremelimumab in Combination With Platinum Based Chemotherapy in Untreated Extensive-Stage Small Cell Lung Cancer (CASPIAN)",
+   "diff": {
+    "completion": [
+     "2026-12-31",
+     "2027-12-31"
+    ]
+   },
+   "updated": "2026-12-14",
+   "seen": "2026-12-15"
+  },
+  {
+   "nct": "NCT03613532",
+   "title": "Venetoclax Added to Fludarabine + Busulfan Prior to Transplant and to Maintenance Therapy for AML, MDS, and MDS/MPN",
+   "diff": {
+    "primary_completion": [
+     "2026-05-05",
+     "2030-05-05"
+    ],
+    "completion": [
+     "2030-03-05",
+     "2030-05-05"
+    ]
+   },
+   "updated": "2026-12-14",
+   "seen": "2026-12-15"
+  },
+  {
+   "nct": "NCT04384484",
+   "title": "Study to Evaluate Loncastuximab Tesirine With Rituximab Versus Immunochemotherapy in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+   "diff": {
+    "status": [
+     "ACTIVE_NOT_RECRUITING",
+     "COMPLETED"
+    ],
+    "completion": [
+     "2028-06-30",
+     "2026-08-17"
+    ]
+   },
+   "updated": "2026-12-14",
+   "seen": "2026-12-15"
+  },
+  {
+   "nct": "NCT04608318",
+   "title": "Ibrutinib Monotherapy Versus Fixed-duration Venetoclax Plus Obinutuzumab Versus Fixed-duration Ibrutinib Plus Venetoclax in Patients With Previously Untreated Chronic Lymphocytic Leukaemia (CLL)",
+   "diff": {
+    "primary_completion": [
+     "2027-09",
+     "2027-12"
+    ],
+    "completion": [
+     "2027-09",
+     "2027-12"
+    ]
+   },
+   "updated": "2026-12-14",
+   "seen": "2026-12-15"
+  },
+  {
+   "nct": "NCT05800366",
+   "title": "A Phase II Study of Glofitamab Plus Polatuzumab-R-CHP for Patients With High-risk Diffuse Large B-cell Lymphoma",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ],
+    "primary_completion": [
+     "2026-09-15",
+     "2027-01-29"
+    ],
+    "enrollment": [
+     41,
+     60
+    ]
+   },
+   "updated": "2026-12-14",
+   "seen": "2026-12-15"
+  },
+  {
+   "nct": "NCT06431594",
+   "title": "A Study to Evaluate the Safety,Tolerability, Pharmacokinetics and Clinical Activity of Mocertatug Rezetecan for Injection in Participants With Advanced Solid Tumors (BEHOLD-1)",
+   "diff": {
+    "primary_completion": [
+     "2027-09-22",
+     "2027-05-21"
+    ],
+    "completion": [
+     "2029-12-31",
+     "2030-02-26"
+    ]
+   },
+   "updated": "2026-12-14",
+   "seen": "2026-12-15"
   }
  ]
 }

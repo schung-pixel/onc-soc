@@ -6,7 +6,7 @@
   "Anal Carcinoma": "1.2027",
   "Appendiceal Neoplasms and Cancers": "1.2027",
   "Basal Cell Skin Cancer": "1.2027",
-  "B-Cell Lymphomas": "4.2026",
+  "B-Cell Lymphomas": "1.2027",
   "Biliary Tract Cancers": "2.2026",
   "Bladder Cancer": "3.2026",
   "Bone Cancer": "2.2027",
@@ -21,7 +21,7 @@
   "Dermatofibrosarcoma Protuberans": "1.2027",
   "Esophageal and Esophagogastric Junction Cancers": "4.2026",
   "Gastric Cancer": "4.2026",
-  "Gastrointestinal Stromal Tumors": "1.2026",
+  "Gastrointestinal Stromal Tumors": "2.2026",
   "Gestational Trophoblastic Neoplasia": "2.2027",
   "Hairy Cell Leukemia": "2.2027",
   "Head and Neck Cancers": "3.2026",
@@ -56,7 +56,7 @@
   "Rectal Cancer": "2.2026",
   "Small Bowel Adenocarcinoma": "2.2026",
   "Small Cell Lung Cancer": "1.2027",
-  "Soft Tissue Sarcoma": "5.2026",
+  "Soft Tissue Sarcoma": "6.2026",
   "Squamous Cell Skin Cancer": "1.2027",
   "Systemic Light Chain Amyloidosis": "2.2027",
   "Systemic Mastocytosis": "3.2026",
@@ -70,7 +70,7 @@
   "Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma": "1.2027",
   "Wilms Tumor (Nephroblastoma)": "1.2026"
  },
- "generated": "2026-12-14T08:02Z",
+ "generated": "2026-12-15T14:10Z",
  "changes": [
   {
    "guideline": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
@@ -143,6 +143,24 @@
    "from": "4.2026",
    "to": "1.2027",
    "seen": "2026-12-12"
+  },
+  {
+   "guideline": "B-Cell Lymphomas",
+   "from": "4.2026",
+   "to": "1.2027",
+   "seen": "2026-12-15"
+  },
+  {
+   "guideline": "Gastrointestinal Stromal Tumors",
+   "from": "1.2026",
+   "to": "2.2026",
+   "seen": "2026-12-15"
+  },
+  {
+   "guideline": "Soft Tissue Sarcoma",
+   "from": "5.2026",
+   "to": "6.2026",
+   "seen": "2026-12-15"
   }
  ]
 }
