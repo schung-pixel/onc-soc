@@ -39,7 +39,7 @@
   "Myelodysplastic Syndromes": "1.2027",
   "Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions": "2.2026",
   "Myeloproliferative Neoplasms": "3.2026",
-  "Neuroblastoma": "2.2026",
+  "Neuroblastoma": "1.2027",
   "Neuroendocrine and Adrenal Tumors": "2.2026",
   "Non-Small Cell Lung Cancer": "2.2027",
   "Occult Primary": "1.2027",
@@ -70,7 +70,7 @@
   "Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma": "1.2027",
   "Wilms Tumor (Nephroblastoma)": "1.2026"
  },
- "generated": "2026-12-15T14:10Z",
+ "generated": "2026-12-16T08:42Z",
  "changes": [
   {
    "guideline": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
@@ -161,6 +161,12 @@
    "from": "5.2026",
    "to": "6.2026",
    "seen": "2026-12-15"
+  },
+  {
+   "guideline": "Neuroblastoma",
+   "from": "2.2026",
+   "to": "1.2027",
+   "seen": "2026-12-16"
   }
  ]
 }
