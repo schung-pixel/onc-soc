@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:20Z",
+ "generated": "2026-12-17T22:15Z",
  "baseline": false,
  "tracked": 760,
  "not_found": [],
@@ -458,6 +458,22 @@
     ]
    },
    "updated": "2026-12-16",
+   "seen": "2026-12-17"
+  },
+  {
+   "nct": "NCT02912572",
+   "title": "Avelumab in Patients With MSS, MSI-H and POLE-mutated Recurrent or Persistent Endometrial Cancer and of Avelumab/Talazoparib and Avelumab/Axitinib in Patients With MSS Recurrent or Persistent Endometrial Cancer",
+   "diff": {
+    "status": [
+     "ACTIVE_NOT_RECRUITING",
+     "COMPLETED"
+    ],
+    "completion": [
+     "2026-11",
+     "2026-11-27"
+    ]
+   },
+   "updated": "2026-12-17",
    "seen": "2026-12-17"
   }
  ]
