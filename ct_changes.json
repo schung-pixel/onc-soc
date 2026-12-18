@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:15Z",
+ "generated": "2026-12-18T22:11Z",
  "baseline": false,
  "tracked": 760,
  "not_found": [],
@@ -475,6 +475,62 @@
    },
    "updated": "2026-12-17",
    "seen": "2026-12-17"
+  },
+  {
+   "nct": "NCT02609776",
+   "title": "Study of Amivantamab, a Human Bispecific EGFR and cMet Antibody, in Participants With Advanced Non-Small Cell Lung Cancer",
+   "diff": {
+    "primary_completion": [
+     "2026-12-31",
+     "2027-12-31"
+    ],
+    "enrollment": [
+     751,
+     753
+    ]
+   },
+   "updated": "2026-12-18",
+   "seen": "2026-12-18"
+  },
+  {
+   "nct": "NCT04210115",
+   "title": "Study of Pembrolizumab (MK-3475) Versus Placebo in Participants With Esophageal Carcinoma Who Are Receiving Chemotherapy and Radiation Therapy (MK-3475-975/KEYNOTE-975)",
+   "diff": {
+    "has_results": [
+     false,
+     true
+    ]
+   },
+   "updated": "2026-12-18",
+   "seen": "2026-12-18"
+  },
+  {
+   "nct": "NCT05301842",
+   "title": "Evaluate Durvalumab and Tremelimumab +/- Lenvatinib in Combination With TACE in Patients With Locoregional HCC",
+   "diff": {
+    "completion": [
+     "2027-02-26",
+     "2027-09-03"
+    ]
+   },
+   "updated": "2026-12-18",
+   "seen": "2026-12-18"
+  },
+  {
+   "nct": "NCT06921785",
+   "title": "Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma",
+   "diff": {
+    "primary_completion": [
+     "2030-03-15",
+     "2030-09-30"
+    ],
+    "completion": [
+     "2030-03-15",
+     "2030-09-30"
+    ]
+   },
+   "updated": "2026-12-18",
+   "seen": "2026-12-18"
   }
  ]
 }

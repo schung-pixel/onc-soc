@@ -1,8 +1,8 @@
 {
  "versions": {
-  "Acute Lymphoblastic Leukemia": "3.2026",
+  "Acute Lymphoblastic Leukemia": "4.2026",
   "Acute Myeloid Leukemia": "1.2027",
-  "Ampullary Adenocarcinoma": "2.2026",
+  "Ampullary Adenocarcinoma": "1.2027",
   "Anal Carcinoma": "1.2027",
   "Appendiceal Neoplasms and Cancers": "1.2027",
   "Basal Cell Skin Cancer": "1.2027",
@@ -37,7 +37,7 @@
   "Mesothelioma: Pleural": "1.2027",
   "Multiple Myeloma": "2.2027",
   "Myelodysplastic Syndromes": "1.2027",
-  "Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions": "2.2026",
+  "Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions": "1.2027",
   "Myeloproliferative Neoplasms": "3.2026",
   "Neuroblastoma": "1.2027",
   "Neuroendocrine and Adrenal Tumors": "2.2026",
@@ -55,7 +55,7 @@
   "Prostate Cancer": "2.2027",
   "Rectal Cancer": "2.2026",
   "Small Bowel Adenocarcinoma": "2.2026",
-  "Small Cell Lung Cancer": "1.2027",
+  "Small Cell Lung Cancer": "2.2027",
   "Soft Tissue Sarcoma": "6.2026",
   "Squamous Cell Skin Cancer": "1.2027",
   "Systemic Light Chain Amyloidosis": "2.2027",
@@ -70,7 +70,7 @@
   "Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma": "1.2027",
   "Wilms Tumor (Nephroblastoma)": "1.2026"
  },
- "generated": "2026-12-17T22:15Z",
+ "generated": "2026-12-18T22:11Z",
  "changes": [
   {
    "guideline": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
@@ -173,6 +173,30 @@
    "from": "4.2026",
    "to": "5.2026",
    "seen": "2026-12-17"
+  },
+  {
+   "guideline": "Acute Lymphoblastic Leukemia",
+   "from": "3.2026",
+   "to": "4.2026",
+   "seen": "2026-12-18"
+  },
+  {
+   "guideline": "Ampullary Adenocarcinoma",
+   "from": "2.2026",
+   "to": "1.2027",
+   "seen": "2026-12-18"
+  },
+  {
+   "guideline": "Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions",
+   "from": "2.2026",
+   "to": "1.2027",
+   "seen": "2026-12-18"
+  },
+  {
+   "guideline": "Small Cell Lung Cancer",
+   "from": "1.2027",
+   "to": "2.2027",
+   "seen": "2026-12-18"
   }
  ]
 }
