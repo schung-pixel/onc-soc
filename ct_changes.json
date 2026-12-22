@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:48Z",
+ "generated": "2026-12-22T23:19Z",
  "baseline": false,
  "tracked": 760,
  "not_found": [],
@@ -554,6 +554,42 @@
     ]
    },
    "updated": "2026-12-21",
+   "seen": "2026-12-22"
+  },
+  {
+   "nct": "NCT04484142",
+   "title": "Study of DS-1062a in Advanced or Metastatic Non-small Cell Lung Cancer With Actionable Genomic Alterations (TROPION-Lung05)",
+   "diff": {
+    "primary_completion": [
+     "2023-03-10",
+     "2022-12-14"
+    ]
+   },
+   "updated": "2026-12-22",
+   "seen": "2026-12-22"
+  },
+  {
+   "nct": "NCT05083169",
+   "title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
+   "diff": {
+    "has_results": [
+     false,
+     true
+    ]
+   },
+   "updated": "2026-12-22",
+   "seen": "2026-12-22"
+  },
+  {
+   "nct": "NCT06475989",
+   "title": "Study of Targeted Therapy vs. Chemotherapy in Patients With Thyroid Cancer",
+   "diff": {
+    "enrollment": [
+     264,
+     132
+    ]
+   },
+   "updated": "2026-12-22",
    "seen": "2026-12-22"
   }
  ]
