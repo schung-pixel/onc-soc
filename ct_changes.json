@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:28Z",
+ "generated": "2026-12-29T01:58Z",
  "baseline": false,
  "tracked": 760,
  "not_found": [],
@@ -591,6 +591,162 @@
    },
    "updated": "2026-12-22",
    "seen": "2026-12-22"
+  },
+  {
+   "nct": "NCT03093116",
+   "title": "A Study of Repotrectinib (TPX-0005) in Patients With Advanced Solid Tumors Harboring ALK, ROS1, or NTRK1-3 Rearrangements",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ],
+    "enrollment": [
+     500,
+     530
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT03319667",
+   "title": "A Study to Investigate the Clinical Benefit of Isatuximab in Combination With Bortezomib, Lenalidomide and Dexamethasone in Adults With Newly Diagnosed Multiple Myeloma Not Eligible for Transplant",
+   "diff": {
+    "completion": [
+     "2027-06-30",
+     "2028-10-26"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT05453903",
+   "title": "A Study of Bleximenib in Combination With Acute Myeloid Leukemia (AML) Directed Therapies",
+   "diff": {
+    "primary_completion": [
+     "2026-10-30",
+     "2026-09-28"
+    ],
+    "completion": [
+     "2027-06-30",
+     "2027-10-05"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT05471843",
+   "title": "Study of Sonrotoclax (BGB-11417) Monotherapy in Participants With Relapsed or Refractory Mantle Cell Lymphoma",
+   "diff": {
+    "completion": [
+     "2027-01-31",
+     "2028-01-31"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT06431594",
+   "title": "A Study to Evaluate the Safety,Tolerability, Pharmacokinetics and Clinical Activity of Mocertatug Rezetecan for Injection in Participants With Advanced Solid Tumors (BEHOLD-1)",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT06625320",
+   "title": "Phase 3 Study of Daraxonrasib (RMC-6236) in Patients With Previously Treated Metastatic Pancreatic Ductal Adenocarcinoma (PDAC)",
+   "diff": {
+    "primary_completion": [
+     "2026-06",
+     "2026-06-15"
+    ],
+    "completion": [
+     "2027-12",
+     "2027-12-29"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT06105632",
+   "title": "A Study to Learn About the Study Medicine Called PF-07220060 in Combination With Fulvestrant in People With HR-positive, HER2-negative Advanced or Metastatic Breast Cancer Who Progressed After a Prior Line of Treatment",
+   "diff": {
+    "enrollment": [
+     333,
+     263
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT07684612",
+   "title": "A Study to Investigate Mocertatug Rezetecan With Bevacizumab Compared With Platinum Doublet With Bevacizumab in Participants With Platinum-sensitive Ovarian Cancer (BEHOLD-Ovarian02)",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT06852222",
+   "title": "A Study of Bleximenib, Venetoclax and Azacitidine For Treatment of Participants With Newly Diagnosed Acute Myeloid Leukemia (AML)",
+   "diff": {
+    "enrollment": [
+     600,
+     680
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT07409272",
+   "title": "A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer",
+   "diff": {
+    "enrollment": [
+     614,
+     350
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT07286266",
+   "title": "A Study to Investigate Mocertatug Rezetecan Compared With Standard of Care in Participants With Platinum-resistant Ovarian Cancer (BEHOLD-Ovarian01)",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
+  },
+  {
+   "nct": "NCT07286331",
+   "title": "A Study to Investigate Mocertatug Rezetecan Compared With Chemotherapy in Participants With Endometrial Cancer After Platinum-based Chemotherapy and Immunotherapy (BEHOLD-Endometrial01)",
+   "diff": {
+    "status": [
+     "RECRUITING",
+     "ACTIVE_NOT_RECRUITING"
+    ]
+   },
+   "updated": "2026-12-28",
+   "seen": "2026-12-29"
   }
  ]
 }
