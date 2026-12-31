@@ -449,6 +449,16 @@
 "has_results": true,
 "enrollment": 834
 },
+"NCT01949805": {
+"nct": "NCT01949805",
+"title": "Pegylated Interferon Alpha-2b Versus Hydroxyurea in Polycythemia Vera",
+"status": "COMPLETED",
+"updated": "2016-11-28",
+"primary_completion": "2016-07",
+"completion": "2016-07",
+"has_results": false,
+"enrollment": 257
+},
 "NCT00565851": {
 "nct": "NCT00565851",
 "title": "Carboplatin, Paclitaxel and Gemcitabine Hydrochloride With or Without Bevacizumab After Surgery in Treating Patients With Recurrent Ovarian, Epithelial, Primary Peritoneal, or Fallopian Tube Cancer",
@@ -869,16 +879,6 @@
 "has_results": true,
 "enrollment": 813
 },
-"NCT01134575": {
-"nct": "NCT01134575",
-"title": "CMC-544 in Relapsed Refractory Acute Lymphoblastic Leukemia (ALL)",
-"status": "COMPLETED",
-"updated": "2026-07-30",
-"primary_completion": "2018-04-18",
-"completion": "2018-04-18",
-"has_results": true,
-"enrollment": 90
-},
 "NCT01740427": {
 "nct": "NCT01740427",
 "title": "A Study of Palbociclib (PD-0332991) + Letrozole vs. Letrozole For 1st Line Treatment Of Postmenopausal Women With ER+/HER2- Advanced Breast Cancer (PALOMA-2)",
@@ -1219,16 +1219,6 @@
 "has_results": false,
 "enrollment": 75
 },
-"NCT02402920": {
-"nct": "NCT02402920",
-"title": "Pembrolizumab and Concurrent Chemoradiotherapy or Radiation Therapy in Treating Patients With Small Cell Lung Cancer",
-"status": "COMPLETED",
-"updated": "2026-03-10",
-"primary_completion": "2025-12-23",
-"completion": "2026-02-09",
-"has_results": true,
-"enrollment": 83
-},
 "NCT02242942": {
 "nct": "NCT02242942",
 "title": "Comparison of the Treatments of Obinutuzumab + Venetoclax Versus Obinutuzumab + Chlorambucil in Patients With Chronic Lymphocytic Leukemia",
@@ -1399,16 +1389,6 @@
 "has_results": false,
 "enrollment": 290
 },
-"NCT01949805": {
-"nct": "NCT01949805",
-"title": "Pegylated Interferon Alpha-2b Versus Hydroxyurea in Polycythemia Vera",
-"status": "COMPLETED",
-"updated": "2016-11-28",
-"primary_completion": "2016-07",
-"completion": "2016-07",
-"has_results": false,
-"enrollment": 257
-},
 "NCT02074839": {
 "nct": "NCT02074839",
 "title": "Study of Orally Administered AG-120 in Subjects With Advanced Hematologic Malignancies With an IDH1 Mutation",
@@ -1508,6 +1488,16 @@
 "completion": "2025-04-28",
 "has_results": true,
 "enrollment": 303
+},
+"NCT02426086": {
+"nct": "NCT02426086",
+"title": "Study to Evaluate Activity of 2 Dose Levels of Imetelstat in Participants With Intermediate-2 or High-Risk Myelofibrosis (MF) Previously Treated With Janus Kinase (JAK) Inhibitor",
+"status": "COMPLETED",
+"updated": "2021-09-14",
+"primary_completion": "2018-04-26",
+"completion": "2020-02-07",
+"has_results": true,
+"enrollment": 107
 },
 "NCT02435433": {
 "nct": "NCT02435433",
@@ -1809,6 +1799,16 @@
 "has_results": false,
 "enrollment": 85
 },
+"NCT02684032": {
+"nct": "NCT02684032",
+"title": "A Study To Assess The Tolerability And Clinical Activity Of Gedatolisib In Combination With Palbociclib/Letrozole Or Palbociclib/Fulvestrant In Women With Metastatic Breast Cancer",
+"status": "COMPLETED",
+"updated": "2022-07-27",
+"primary_completion": "2022-01-19",
+"completion": "2022-01-19",
+"has_results": false,
+"enrollment": 141
+},
 "NCT02252042": {
 "nct": "NCT02252042",
 "title": "Pembrolizumab (MK-3475) Versus Standard Treatment for Recurrent or Metastatic Head and Neck Cancer (MK-3475-040/KEYNOTE-040)",
@@ -2019,16 +2019,6 @@
 "has_results": true,
 "enrollment": 1324
 },
-"NCT02854436": {
-"nct": "NCT02854436",
-"title": "An Efficacy and Safety Study of Niraparib in Men With Metastatic Castration-Resistant Prostate Cancer and DNA-Repair Anomalies",
-"status": "COMPLETED",
-"updated": "2025-12-22",
-"primary_completion": "2021-01-26",
-"completion": "2023-08-16",
-"has_results": true,
-"enrollment": 289
-},
 "NCT02987543": {
 "nct": "NCT02987543",
 "title": "Study of Olaparib (Lynparza™) Versus Enzalutamide or Abiraterone Acetate in Men With Metastatic Castration-Resistant Prostate Cancer (PROfound Study)",
@@ -2119,16 +2109,6 @@
 "has_results": true,
 "enrollment": 80
 },
-"NCT02935257": {
-"nct": "NCT02935257",
-"title": "Immunotherapy for High Risk/Relapsed CD19+ Acute Lymphoblastic Leukaemia, B-cell Non-Hodgkin's Lymphoma (B-NHL) and Chronic Lymphocytic Leukaemia (CLL)/ Small Lymphocytic Lymphoma (SLL) Using CAR T-cells to Target CD19",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-03",
-"primary_completion": "2024-08-15",
-"completion": "2033-12",
-"has_results": false,
-"enrollment": 72
-},
 "NCT03319667": {
 "nct": "NCT03319667",
 "title": "A Study to Investigate the Clinical Benefit of Isatuximab in Combination With Bortezomib, Lenalidomide and Dexamethasone in Adults With Newly Diagnosed Multiple Myeloma Not Eligible for Transplant",
@@ -2138,16 +2118,6 @@
 "completion": "2028-10-26",
 "has_results": false,
 "enrollment": 475
-},
-"NCT03006926": {
-"nct": "NCT03006926",
-"title": "A Trial of Lenvatinib Plus Pembrolizumab in Participants With Hepatocellular Carcinoma",
-"status": "COMPLETED",
-"updated": "2023-12-13",
-"primary_completion": "2019-10-31",
-"completion": "2022-11-22",
-"has_results": true,
-"enrollment": 104
 },
 "NCT03556839": {
 "nct": "NCT03556839",
@@ -2209,6 +2179,16 @@
 "has_results": true,
 "enrollment": 405
 },
+"NCT03580928": {
+"nct": "NCT03580928",
+"title": "Acalabrutinib, Venetoclax, and Obinutuzumab for Initial Therapy of CLL",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-02-13",
+"primary_completion": "2024-04-10",
+"completion": "2027-12-31",
+"has_results": true,
+"enrollment": 72
+},
 "NCT03505320": {
 "nct": "NCT03505320",
 "title": "A Study of Zolbetuximab (IMAB362) in Adults With Gastric Cancer",
@@ -2218,6 +2198,16 @@
 "completion": "2028-05-31",
 "has_results": false,
 "enrollment": 143
+},
+"NCT03589326": {
+"nct": "NCT03589326",
+"title": "A Study of Ponatinib Versus Imatinib in Adults With Acute Lymphoblastic Leukemia",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-16",
+"primary_completion": "2022-08-12",
+"completion": "2030-06-30",
+"has_results": true,
+"enrollment": 245
 },
 "NCT03059823": {
 "nct": "NCT03059823",
@@ -2258,6 +2248,16 @@
 "completion": "2027-02",
 "has_results": true,
 "enrollment": 857
+},
+"NCT03594422": {
+"nct": "NCT03594422",
+"title": "A Study of HQP1351 in Patients With GIST or Other Solid Tumors",
+"status": "RECRUITING",
+"updated": "2026-04-09",
+"primary_completion": "2027-12",
+"completion": "2028-12",
+"has_results": false,
+"enrollment": 100
 },
 "NCT03533283": {
 "nct": "NCT03533283",
@@ -2449,16 +2449,6 @@
 "has_results": true,
 "enrollment": 712
 },
-"NCT03150693": {
-"nct": "NCT03150693",
-"title": "Inotuzumab Ozogamicin and Frontline Chemotherapy in Treating Young Adults With Newly Diagnosed B Acute Lymphoblastic Leukemia",
-"status": "RECRUITING",
-"updated": "2026-11-03",
-"primary_completion": "2027-11-01",
-"completion": "2028-04-01",
-"has_results": false,
-"enrollment": 303
-},
 "NCT03106779": {
 "nct": "NCT03106779",
 "title": "Study of Efficacy of CML-CP Patients Treated With ABL001 Versus Bosutinib, Previously Treated With 2 or More TKIs",
@@ -2498,16 +2488,6 @@
 "completion": "2021-07-28",
 "has_results": false,
 "enrollment": 150
-},
-"NCT03525678": {
-"nct": "NCT03525678",
-"title": "A Study to Investigate the Efficacy and Safety of Two Doses of GSK2857916 in Participants With Multiple Myeloma Who Have Failed Prior Treatment With an Anti-CD38 Antibody",
-"status": "COMPLETED",
-"updated": "2025-09-03",
-"primary_completion": "2019-06-21",
-"completion": "2024-09-12",
-"has_results": true,
-"enrollment": 221
 },
 "NCT03088540": {
 "nct": "NCT03088540",
@@ -2628,16 +2608,6 @@
 "completion": "2027-07-31",
 "has_results": false,
 "enrollment": 50
-},
-"NCT03047928": {
-"nct": "NCT03047928",
-"title": "Combination Therapy With Nivolumab and PD-L1/IDO Peptide Vaccine to Patients With Metastatic Melanoma",
-"status": "COMPLETED",
-"updated": "2025-02-20",
-"primary_completion": "2022-12-31",
-"completion": "2022-12-31",
-"has_results": true,
-"enrollment": 48
 },
 "NCT03529110": {
 "nct": "NCT03529110",
@@ -2769,6 +2739,16 @@
 "has_results": true,
 "enrollment": 702
 },
+"NCT03613532": {
+"nct": "NCT03613532",
+"title": "Venetoclax Added to Fludarabine + Busulfan Prior to Transplant and to Maintenance Therapy for AML, MDS, and MDS/MPN",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-14",
+"primary_completion": "2030-05-05",
+"completion": "2030-05-05",
+"has_results": false,
+"enrollment": 102
+},
 "NCT03164616": {
 "nct": "NCT03164616",
 "title": "Study of Durvalumab + Tremelimumab With Chemotherapy or Durvalumab With Chemotherapy or Chemotherapy Alone for Patients With Lung Cancer (POSEIDON).",
@@ -2799,15 +2779,15 @@
 "has_results": false,
 "enrollment": 333
 },
-"NCT02942290": {
-"nct": "NCT02942290",
-"title": "A Study Evaluating Venetoclax in Combination With Azacitidine in Participants With Treatment-Naïve Higher-Risk Myelodysplastic Syndromes (MDS)",
-"status": "COMPLETED",
-"updated": "2026-08-12",
-"primary_completion": "2026-04-15",
-"completion": "2026-04-15",
+"NCT03576417": {
+"nct": "NCT03576417",
+"title": "A Trial Evaluating the Addition of Nivolumab to Cisplatin-RT for Treatment of Cancers of the Head and Neck",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-10-02",
+"primary_completion": "2027-08",
+"completion": "2027-09",
 "has_results": false,
-"enrollment": 134
+"enrollment": 680
 },
 "NCT03043872": {
 "nct": "NCT03043872",
@@ -2848,6 +2828,26 @@
 "completion": "2027-11-30",
 "has_results": false,
 "enrollment": 400
+},
+"NCT03589469": {
+"nct": "NCT03589469",
+"title": "Study to Evaluate the Efficacy and Safety of Loncastuximab Tesirine in Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+"status": "COMPLETED",
+"updated": "2023-08-29",
+"primary_completion": "2020-05-24",
+"completion": "2022-08-09",
+"has_results": true,
+"enrollment": 145
+},
+"NCT03600883": {
+"nct": "NCT03600883",
+"title": "A Phase 1/2, Study Evaluating the Safety, Tolerability, PK, and Efficacy of Sotorasib (AMG 510) in Subjects With Solid Tumors With a Specific KRAS Mutation (CodeBreaK 100)",
+"status": "COMPLETED",
+"updated": "2026-12-28",
+"primary_completion": "2026-05-29",
+"completion": "2026-05-29",
+"has_results": false,
+"enrollment": 713
 },
 "NCT02927769": {
 "nct": "NCT02927769",
@@ -3059,6 +3059,16 @@
 "has_results": true,
 "enrollment": 1060
 },
+"NCT04036682": {
+"nct": "NCT04036682",
+"title": "A Phase 1/2 Trial of CLN-081 in Patients With Non-Small Cell Lung Cancer",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-06-17",
+"primary_completion": "2025-10-13",
+"completion": "2028-03-31",
+"has_results": false,
+"enrollment": 284
+},
 "NCT03964727": {
 "nct": "NCT03964727",
 "title": "Study of Sacituzumab Govitecan in Participants With Metastatic Solid Tumors",
@@ -3129,16 +3139,6 @@
 "has_results": true,
 "enrollment": 478
 },
-"NCT03580928": {
-"nct": "NCT03580928",
-"title": "Acalabrutinib, Venetoclax, and Obinutuzumab for Initial Therapy of CLL",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-02-13",
-"primary_completion": "2024-04-10",
-"completion": "2027-12-31",
-"has_results": true,
-"enrollment": 72
-},
 "NCT03959085": {
 "nct": "NCT03959085",
 "title": "Inotuzumab Ozogamicin and Post-Induction Chemotherapy in Treating Patients With High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and B-LLy",
@@ -3168,16 +3168,6 @@
 "completion": "2024-08-27",
 "has_results": true,
 "enrollment": 997
-},
-"NCT03589326": {
-"nct": "NCT03589326",
-"title": "A Study of Ponatinib Versus Imatinib in Adults With Acute Lymphoblastic Leukemia",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-16",
-"primary_completion": "2022-08-12",
-"completion": "2030-06-30",
-"has_results": true,
-"enrollment": 245
 },
 "NCT04025879": {
 "nct": "NCT04025879",
@@ -3218,16 +3208,6 @@
 "completion": "2027-07-31",
 "has_results": true,
 "enrollment": 187
-},
-"NCT03594422": {
-"nct": "NCT03594422",
-"title": "A Study of HQP1351 in Patients With GIST or Other Solid Tumors",
-"status": "RECRUITING",
-"updated": "2026-04-09",
-"primary_completion": "2027-12",
-"completion": "2028-12",
-"has_results": false,
-"enrollment": 100
 },
 "NCT03845166": {
 "nct": "NCT03845166",
@@ -3279,15 +3259,15 @@
 "has_results": false,
 "enrollment": 731
 },
-"NCT04246177": {
-"nct": "NCT04246177",
-"title": "Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)",
-"status": "TERMINATED",
-"updated": "2026-09-03",
-"primary_completion": "2025-08-19",
-"completion": "2026-03-26",
-"has_results": true,
-"enrollment": 480
+"NCT04285086": {
+"nct": "NCT04285086",
+"title": "Ropeginterferon Alfa-2b (P1101) vs. Anagrelide in Essential Thrombocythemia Patients With Hydroxyurea Resistance or Intolerance",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-07-22",
+"primary_completion": "2024-11-12",
+"completion": "2029-08-31",
+"has_results": false,
+"enrollment": 174
 },
 "NCT03645928": {
 "nct": "NCT03645928",
@@ -3309,6 +3289,16 @@
 "has_results": true,
 "enrollment": 709
 },
+"NCT04340141": {
+"nct": "NCT04340141",
+"title": "Testing the Use of the Usual Chemotherapy Before and After Surgery for Removable Pancreatic Cancer",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-09-04",
+"primary_completion": "2028-12-31",
+"completion": "2030-11-01",
+"has_results": false,
+"enrollment": 358
+},
 "NCT03901339": {
 "nct": "NCT03901339",
 "title": "Study of Sacituzumab Govitecan-hziy Versus Treatment of Physician's Choice in Participants With HR+/HER2- Metastatic Breast Cancer",
@@ -3328,6 +3318,26 @@
 "completion": "2024-03-25",
 "has_results": false,
 "enrollment": 338
+},
+"NCT04303780": {
+"nct": "NCT04303780",
+"title": "Study to Compare AMG 510 \"Proposed INN Sotorasib\" With Docetaxel in Non Small Cell Lung Cancer (NSCLC) (CodeBreak 200).",
+"status": "COMPLETED",
+"updated": "2026-07-22",
+"primary_completion": "2022-08-02",
+"completion": "2026-06-24",
+"has_results": true,
+"enrollment": 345
+},
+"NCT04351555": {
+"nct": "NCT04351555",
+"title": "A Study of Osimertinib With or Without Chemotherapy Versus Chemotherapy Alone as Neoadjuvant Therapy for Patients With EGFRm Positive Resectable Non-Small Cell Lung Cancer",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-08",
+"primary_completion": "2024-10-15",
+"completion": "2029-06-13",
+"has_results": true,
+"enrollment": 358
 },
 "NCT03786081": {
 "nct": "NCT03786081",
@@ -3419,6 +3429,16 @@
 "has_results": true,
 "enrollment": 453
 },
+"NCT04296890": {
+"nct": "NCT04296890",
+"title": "A Study of Mirvetuximab Soravtansine in Platinum-Resistant, Advanced High-Grade Epithelial Ovarian, Primary Peritoneal, or Fallopian Tube Cancers With High Folate Receptor-Alpha Expression",
+"status": "COMPLETED",
+"updated": "2024-08-07",
+"primary_completion": "2021-11-16",
+"completion": "2022-11-16",
+"has_results": true,
+"enrollment": 106
+},
 "NCT03839771": {
 "nct": "NCT03839771",
 "title": "A Study of Ivosidenib or Enasidenib in Combination With Induction Therapy and Consolidation Therapy, Followed by Maintenance Therapy in Patients With Newly Diagnosed Acute Myeloid Leukemia or Myedysplastic Syndrome EB2, With an IDH1 or IDH2 Mutation, Respectively, Eligible for Intensive Chemotherapy",
@@ -3469,6 +3489,16 @@
 "has_results": false,
 "enrollment": 610
 },
+"NCT04322539": {
+"nct": "NCT04322539",
+"title": "A Study of Efficacy and Safety of Fruquintinib (HMPL-013) in Participants With Metastatic Colorectal Cancer",
+"status": "COMPLETED",
+"updated": "2025-04-04",
+"primary_completion": "2022-07-29",
+"completion": "2024-04-24",
+"has_results": true,
+"enrollment": 691
+},
 "NCT03897881": {
 "nct": "NCT03897881",
 "title": "An Efficacy Study of Adjuvant Treatment With the Personalized Cancer Vaccine mRNA-4157 and Pembrolizumab in Participants With High-Risk Melanoma (KEYNOTE-942)",
@@ -3478,6 +3508,16 @@
 "completion": "2032-11-21",
 "has_results": false,
 "enrollment": 267
+},
+"NCT04305496": {
+"nct": "NCT04305496",
+"title": "Capivasertib+Fulvestrant vs Placebo+Fulvestrant as Treatment for Locally Advanced (Inoperable) or Metastatic HR+/HER2- Breast Cancer",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-04-30",
+"primary_completion": "2023-05-09",
+"completion": "2026-06-22",
+"has_results": true,
+"enrollment": 818
 },
 "NCT03847428": {
 "nct": "NCT03847428",
@@ -3538,6 +3578,16 @@
 "completion": "2027-09-28",
 "has_results": true,
 "enrollment": 363
+},
+"NCT04269200": {
+"nct": "NCT04269200",
+"title": "Durvalumab With or Without Olaparib as Maintenance Therapy After First-Line Treatment of Advanced and Recurrent Endometrial Cancer",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-11-05",
+"primary_completion": "2024-07-08",
+"completion": "2027-04-01",
+"has_results": true,
+"enrollment": 805
 },
 "NCT04107727": {
 "nct": "NCT04107727",
@@ -3609,16 +3659,6 @@
 "has_results": true,
 "enrollment": 42
 },
-"NCT03613532": {
-"nct": "NCT03613532",
-"title": "Venetoclax Added to Fludarabine + Busulfan Prior to Transplant and to Maintenance Therapy for AML, MDS, and MDS/MPN",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-14",
-"primary_completion": "2030-05-05",
-"completion": "2030-05-05",
-"has_results": false,
-"enrollment": 102
-},
 "NCT04164901": {
 "nct": "NCT04164901",
 "title": "Study of Vorasidenib (AG-881) in Participants With Residual or Recurrent Grade 2 Glioma With an IDH1 or IDH2 Mutation (INDIGO)",
@@ -3628,16 +3668,6 @@
 "completion": "2028-05",
 "has_results": true,
 "enrollment": 331
-},
-"NCT03576417": {
-"nct": "NCT03576417",
-"title": "A Trial Evaluating the Addition of Nivolumab to Cisplatin-RT for Treatment of Cancers of the Head and Neck",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-10-02",
-"primary_completion": "2027-08",
-"completion": "2027-09",
-"has_results": false,
-"enrollment": 680
 },
 "NCT04145622": {
 "nct": "NCT04145622",
@@ -3709,16 +3739,6 @@
 "has_results": false,
 "enrollment": 785
 },
-"NCT04246047": {
-"nct": "NCT04246047",
-"title": "Evaluation of Efficacy and Safety of Belantamab Mafodotin, Bortezomib and Dexamethasone Versus Daratumumab, Bortezomib and Dexamethasone in Participants With Relapsed/Refractory Multiple Myeloma",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-21",
-"primary_completion": "2023-10-02",
-"completion": "2029-10-08",
-"has_results": true,
-"enrollment": 494
-},
 "NCT04211337": {
 "nct": "NCT04211337",
 "title": "A Study of Selpercatinib (LY3527723) in Participants With RET-Mutant Medullary Thyroid Cancer",
@@ -3749,16 +3769,6 @@
 "has_results": false,
 "enrollment": 41
 },
-"NCT03589469": {
-"nct": "NCT03589469",
-"title": "Study to Evaluate the Efficacy and Safety of Loncastuximab Tesirine in Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
-"status": "COMPLETED",
-"updated": "2023-08-29",
-"primary_completion": "2020-05-24",
-"completion": "2022-08-09",
-"has_results": true,
-"enrollment": 145
-},
 "NCT03836261": {
 "nct": "NCT03836261",
 "title": "Study of Acalabrutinib (ACP-196) in Combination With Venetoclax (ABT-199), With and Without Obinutuzumab (GA101) Versus Chemoimmunotherapy for Previously Untreated CLL",
@@ -3768,16 +3778,6 @@
 "completion": "2027-04-30",
 "has_results": false,
 "enrollment": 984
-},
-"NCT03600883": {
-"nct": "NCT03600883",
-"title": "A Phase 1/2, Study Evaluating the Safety, Tolerability, PK, and Efficacy of Sotorasib (AMG 510) in Subjects With Solid Tumors With a Specific KRAS Mutation (CodeBreaK 100)",
-"status": "COMPLETED",
-"updated": "2026-12-28",
-"primary_completion": "2026-05-29",
-"completion": "2026-05-29",
-"has_results": false,
-"enrollment": 713
 },
 "NCT04008030": {
 "nct": "NCT04008030",
@@ -3959,16 +3959,6 @@
 "has_results": false,
 "enrollment": 40
 },
-"NCT03811002": {
-"nct": "NCT03811002",
-"title": "Testing the Addition of a New Immunotherapy Drug, Atezolizumab (MPDL3280A), to the Usual Chemoradiation (CRT) Therapy Treatment for Limited Stage Small Cell Lung Cancer (LS-SCLC)",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-11",
-"primary_completion": "2024-04-21",
-"completion": "2029-02-21",
-"has_results": true,
-"enrollment": 544
-},
 "NCT03957590": {
 "nct": "NCT03957590",
 "title": "A Study to Investigate Tislelizumab (BGB-A317) Versus Placebo in Combination With Concurrent Chemoradiotherapy in Participants With Localized Esophageal Squamous Cell Carcinoma",
@@ -3998,6 +3988,16 @@
 "completion": "2029-01",
 "has_results": false,
 "enrollment": 666
+},
+"NCT04277637": {
+"nct": "NCT04277637",
+"title": "Study of Bcl-2 Inhibitor Sonrotoclax (BGB-11417) in Participants With Mature B-Cell Malignancies",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-02",
+"primary_completion": "2027-05-31",
+"completion": "2027-05-31",
+"has_results": false,
+"enrollment": 437
 },
 "NCT04613596": {
 "nct": "NCT04613596",
@@ -4078,6 +4078,16 @@
 "completion": "2027-04-22",
 "has_results": false,
 "enrollment": 1688
+},
+"NCT04988555": {
+"nct": "NCT04988555",
+"title": "A Phase 1/2 Study of Enzomenib (DSP-5336) in Patients With Acute Leukemia (Horizen-1)",
+"status": "RECRUITING",
+"updated": "2026-03-24",
+"primary_completion": "2027-06-30",
+"completion": "2027-12-31",
+"has_results": false,
+"enrollment": 606
 },
 "NCT04484142": {
 "nct": "NCT04484142",
@@ -4239,16 +4249,6 @@
 "has_results": false,
 "enrollment": 173
 },
-"NCT04404660": {
-"nct": "NCT04404660",
-"title": "A Study of CD19 Targeted CAR T Cell Therapy in Adult Patients With Relapsed or Refractory B Cell Acute Lymphoblastic Leukaemia (ALL)",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-04-08",
-"primary_completion": "2029-06-30",
-"completion": "2029-06-30",
-"has_results": false,
-"enrollment": 153
-},
 "NCT04501120": {
 "nct": "NCT04501120",
 "title": "Study of Lisaftoclax (APG-2575) Single Agent and Combination With Therapy in Patients Relapsed/Refractory AML",
@@ -4278,6 +4278,16 @@
 "completion": "2027-08-25",
 "has_results": true,
 "enrollment": 303
+},
+"NCT05006716": {
+"nct": "NCT05006716",
+"title": "A Dose-Escalation and Expansion Study of Tacabrutideg (BGB-16673) in Participants With B-Cell Malignancies",
+"status": "RECRUITING",
+"updated": "2026-12-08",
+"primary_completion": "2027-03",
+"completion": "2030-03",
+"has_results": false,
+"enrollment": 689
 },
 "NCT04775485": {
 "nct": "NCT04775485",
@@ -4309,15 +4319,15 @@
 "has_results": false,
 "enrollment": 640
 },
-"NCT04285086": {
-"nct": "NCT04285086",
-"title": "Ropeginterferon Alfa-2b (P1101) vs. Anagrelide in Essential Thrombocythemia Patients With Hydroxyurea Resistance or Intolerance",
+"NCT04994717": {
+"nct": "NCT04994717",
+"title": "Study Comparing Blinatumomab Alternating With Low-intensity Chemotherapy Versus Standard of Care Chemotherapy for Older Adults With Newly Diagnosed Philadelphia-negative B-cell Precursor Acute Lymphoblastic Leukemia",
 "status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-07-22",
-"primary_completion": "2024-11-12",
-"completion": "2029-08-31",
+"updated": "2026-12-07",
+"primary_completion": "2029-09-07",
+"completion": "2031-06-30",
 "has_results": false,
-"enrollment": 174
+"enrollment": 303
 },
 "NCT04622319": {
 "nct": "NCT04622319",
@@ -4389,16 +4399,6 @@
 "has_results": true,
 "enrollment": 866
 },
-"NCT04340141": {
-"nct": "NCT04340141",
-"title": "Testing the Use of the Usual Chemotherapy Before and After Surgery for Removable Pancreatic Cancer",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-09-04",
-"primary_completion": "2028-12-31",
-"completion": "2030-11-01",
-"has_results": false,
-"enrollment": 358
-},
 "NCT04607421": {
 "nct": "NCT04607421",
 "title": "A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer",
@@ -4409,25 +4409,15 @@
 "has_results": true,
 "enrollment": 841
 },
-"NCT04303780": {
-"nct": "NCT04303780",
-"title": "Study to Compare AMG 510 \"Proposed INN Sotorasib\" With Docetaxel in Non Small Cell Lung Cancer (NSCLC) (CodeBreak 200).",
-"status": "COMPLETED",
-"updated": "2026-07-22",
-"primary_completion": "2022-08-02",
-"completion": "2026-06-24",
-"has_results": true,
-"enrollment": 345
-},
-"NCT04351555": {
-"nct": "NCT04351555",
-"title": "A Study of Osimertinib With or Without Chemotherapy Versus Chemotherapy Alone as Neoadjuvant Therapy for Patients With EGFRm Positive Resectable Non-Small Cell Lung Cancer",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-08",
-"primary_completion": "2024-10-15",
-"completion": "2029-06-13",
-"has_results": true,
-"enrollment": 358
+"NCT04988815": {
+"nct": "NCT04988815",
+"title": "Ropeginterferon Alfa 2b for Early Myelofibrosis",
+"status": "UNKNOWN",
+"updated": "2022-10-06",
+"primary_completion": "2025-07-31",
+"completion": "2025-12-31",
+"has_results": false,
+"enrollment": 50
 },
 "NCT04965493": {
 "nct": "NCT04965493",
@@ -4499,6 +4489,16 @@
 "has_results": false,
 "enrollment": 55
 },
+"NCT05043090": {
+"nct": "NCT05043090",
+"title": "Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-10-21",
+"primary_completion": "2025-12-31",
+"completion": "2027-02-01",
+"has_results": false,
+"enrollment": 148
+},
 "NCT04793958": {
 "nct": "NCT04793958",
 "title": "Phase 3 Study of MRTX849 With Cetuximab vs Chemotherapy in Patients With Advanced Colorectal Cancer With KRAS G12C Mutation (KRYSTAL-10)",
@@ -4508,16 +4508,6 @@
 "completion": "2026-10-23",
 "has_results": false,
 "enrollment": 461
-},
-"NCT04296890": {
-"nct": "NCT04296890",
-"title": "A Study of Mirvetuximab Soravtansine in Platinum-Resistant, Advanced High-Grade Epithelial Ovarian, Primary Peritoneal, or Fallopian Tube Cancers With High Folate Receptor-Alpha Expression",
-"status": "COMPLETED",
-"updated": "2024-08-07",
-"primary_completion": "2021-11-16",
-"completion": "2022-11-16",
-"has_results": true,
-"enrollment": 106
 },
 "NCT04848753": {
 "nct": "NCT04848753",
@@ -4549,6 +4539,16 @@
 "has_results": true,
 "enrollment": 483
 },
+"NCT04576156": {
+"nct": "NCT04576156",
+"title": "A Study Comparing Imetelstat Versus Best Available Therapy for the Treatment of Intermediate-2 or High-risk Myelofibrosis (MF) Who Have Not Responded to Janus Kinase (JAK)-Inhibitor Treatment",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-07-08",
+"primary_completion": "2028-06-30",
+"completion": "2028-06-30",
+"has_results": false,
+"enrollment": 327
+},
 "NCT04485260": {
 "nct": "NCT04485260",
 "title": "An Open-Label, Multicenter, Phase 1b/2 Study of the Safety and Efficacy of KRT-232 Combined With Ruxolitinib in Patients With Primary Myelofibrosis (PMF), Post-Polycythemia Vera MF (Post-PV-MF), Or Post-Essential Thrombocythemia MF (Post ET-MF) Who Have a Suboptimal Response to Ruxolitinib",
@@ -4559,35 +4559,25 @@
 "has_results": false,
 "enrollment": 36
 },
-"NCT04322539": {
-"nct": "NCT04322539",
-"title": "A Study of Efficacy and Safety of Fruquintinib (HMPL-013) in Participants With Metastatic Colorectal Cancer",
-"status": "COMPLETED",
-"updated": "2025-04-04",
-"primary_completion": "2022-07-29",
-"completion": "2024-04-24",
-"has_results": true,
-"enrollment": 691
-},
-"NCT04305496": {
-"nct": "NCT04305496",
-"title": "Capivasertib+Fulvestrant vs Placebo+Fulvestrant as Treatment for Locally Advanced (Inoperable) or Metastatic HR+/HER2- Breast Cancer",
+"NCT05048797": {
+"nct": "NCT05048797",
+"title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
 "status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-04-30",
-"primary_completion": "2023-05-09",
-"completion": "2026-06-22",
-"has_results": true,
-"enrollment": 818
+"updated": "2026-12-28",
+"primary_completion": "2026-06-09",
+"completion": "2027-07-30",
+"has_results": false,
+"enrollment": 454
 },
-"NCT04269200": {
-"nct": "NCT04269200",
-"title": "Durvalumab With or Without Olaparib as Maintenance Therapy After First-Line Treatment of Advanced and Recurrent Endometrial Cancer",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-11-05",
-"primary_completion": "2024-07-08",
-"completion": "2027-04-01",
-"has_results": true,
-"enrollment": 805
+"NCT05020236": {
+"nct": "NCT05020236",
+"title": "A Study to Learn About the Study Medicine Elranatamab Alone and With Daratumumab in People With Multiple Myeloma Who Have Received Other Treatments",
+"status": "RECRUITING",
+"updated": "2026-08-24",
+"primary_completion": "2026-02-26",
+"completion": "2027-05-31",
+"has_results": false,
+"enrollment": 893
 },
 "NCT04982237": {
 "nct": "NCT04982237",
@@ -4609,6 +4599,16 @@
 "has_results": true,
 "enrollment": 153
 },
+"NCT04947319": {
+"nct": "NCT04947319",
+"title": "Study of Tirabrutinib (ONO-4059) in Patients With Primary Central Nervous System Lymphoma (PROSPECT Study)",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-03-30",
+"primary_completion": "2026-01-27",
+"completion": "2027-03-31",
+"has_results": false,
+"enrollment": 119
+},
 "NCT04603495": {
 "nct": "NCT04603495",
 "title": "Phase 3 Study of Pelabresib (CPI-0610) in Myelofibrosis (MF) (MANIFEST-2)",
@@ -4628,6 +4628,16 @@
 "completion": "2026-08-25",
 "has_results": true,
 "enrollment": 187
+},
+"NCT04988295": {
+"nct": "NCT04988295",
+"title": "A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Mutated Locally Advanced or Metastatic Non- Small Cell Lung Cancer After Osimertinib Failure",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-21",
+"primary_completion": "2023-07-10",
+"completion": "2028-07-03",
+"has_results": true,
+"enrollment": 776
 },
 "NCT04644237": {
 "nct": "NCT04644237",
@@ -4879,16 +4889,6 @@
 "has_results": false,
 "enrollment": 554
 },
-"NCT04497844": {
-"nct": "NCT04497844",
-"title": "A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for the Treatment of Participants With Deleterious Germline or Somatic Homologous Recombination Repair (HRR) Gene-MutatedProstatic Neoplasms (mCSPC)",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-11-04",
-"primary_completion": "2025-01-07",
-"completion": "2027-11-01",
-"has_results": true,
-"enrollment": 696
-},
 "NCT04516616": {
 "nct": "NCT04516616",
 "title": "Pd-1 Antibody Combined Neoadjuvant Chemotherapy for Locally Advanced Cervical Cancer",
@@ -4909,6 +4909,16 @@
 "has_results": false,
 "enrollment": 747
 },
+"NCT04995523": {
+"nct": "NCT04995523",
+"title": "A Study of AZD2936 Anti-TIGIT/Anti-PD-1 Bispecific Antibody in Participants With Advanced or Metastatic NSCLC",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-28",
+"primary_completion": "2028-06-01",
+"completion": "2028-06-01",
+"has_results": false,
+"enrollment": 212
+},
 "NCT04975997": {
 "nct": "NCT04975997",
 "title": "Open-label Study Comparing Iberdomide, Daratumumab and Dexamethasone (IberDd) Versus Daratumumab, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma (RRMM)",
@@ -4928,16 +4938,6 @@
 "completion": "2026-08-10",
 "has_results": false,
 "enrollment": 393
-},
-"NCT04277637": {
-"nct": "NCT04277637",
-"title": "Study of Bcl-2 Inhibitor Sonrotoclax (BGB-11417) in Participants With Mature B-Cell Malignancies",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-02",
-"primary_completion": "2027-05-31",
-"completion": "2027-05-31",
-"has_results": false,
-"enrollment": 437
 },
 "NCT04384484": {
 "nct": "NCT04384484",
@@ -5029,6 +5029,16 @@
 "has_results": false,
 "enrollment": 547
 },
+"NCT05261399": {
+"nct": "NCT05261399",
+"title": "Savolitinib Plus Osimertinib Versus Platinum-based Doublet Chemotherapy in Participants With Non-Small Cell Lung Cancer Who Have Progressed on Osimertinib Treatment",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-03",
+"primary_completion": "2026-07-06",
+"completion": "2027-12-31",
+"has_results": false,
+"enrollment": 341
+},
 "NCT05552976": {
 "nct": "NCT05552976",
 "title": "A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma (SUCCESSOR-2)",
@@ -5058,6 +5068,26 @@
 "completion": "2026-12-31",
 "has_results": false,
 "enrollment": 84
+},
+"NCT05899608": {
+"nct": "NCT05899608",
+"title": "Clinical Study of Ivonescimab for First-line Treatment of Metastatic NSCLC Patients",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-11",
+"primary_completion": "2028-12-31",
+"completion": "2029-12-31",
+"has_results": false,
+"enrollment": 1600
+},
+"NCT05844150": {
+"nct": "NCT05844150",
+"title": "A Study of PM8002 (Anti-PD-L1/VEGF) in Combination With Chemotherapy in Patients With ES-SCLC",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2025-03-12",
+"primary_completion": "2024-05-10",
+"completion": "2025-12",
+"has_results": false,
+"enrollment": 50
 },
 "NCT05479994": {
 "nct": "NCT05479994",
@@ -5108,6 +5138,16 @@
 "completion": "2028-06",
 "has_results": false,
 "enrollment": 510
+},
+"NCT05501886": {
+"nct": "NCT05501886",
+"title": "Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breast Cancer (VIKTORIA-1)",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-02-10",
+"primary_completion": "2026-06-30",
+"completion": "2026-12-31",
+"has_results": false,
+"enrollment": 701
 },
 "NCT05445778": {
 "nct": "NCT05445778",
@@ -5249,6 +5289,16 @@
 "has_results": false,
 "enrollment": 177
 },
+"NCT05911295": {
+"nct": "NCT05911295",
+"title": "Disitamab Vedotin With Pembrolizumab vs Chemotherapy in Previously Untreated Urothelial Cancer Expressing HER2",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-07-22",
+"primary_completion": "2027-01-29",
+"completion": "2029-04-30",
+"has_results": false,
+"enrollment": 412
+},
 "NCT05168423": {
 "nct": "NCT05168423",
 "title": "CART-EGFR-IL13Ra2 in EGFR Amplified Recurrent GBM",
@@ -5288,16 +5338,6 @@
 "completion": "2027-09-28",
 "has_results": true,
 "enrollment": 654
-},
-"NCT05006716": {
-"nct": "NCT05006716",
-"title": "A Dose-Escalation and Expansion Study of Tacabrutideg (BGB-16673) in Participants With B-Cell Malignancies",
-"status": "RECRUITING",
-"updated": "2026-12-08",
-"primary_completion": "2027-03",
-"completion": "2030-03",
-"has_results": false,
-"enrollment": 689
 },
 "NCT05379985": {
 "nct": "NCT05379985",
@@ -5359,16 +5399,6 @@
 "has_results": false,
 "enrollment": 54
 },
-"NCT05155254": {
-"nct": "NCT05155254",
-"title": "IO102-IO103 in Combination With Pembrolizumab Versus Pembrolizumab Alone in Advanced Melanoma (IOB-013 / KN-D18)",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2025-08-28",
-"primary_completion": "2025-05-30",
-"completion": "2027-09",
-"has_results": false,
-"enrollment": 407
-},
 "NCT05585320": {
 "nct": "NCT05585320",
 "title": "A Phase 1/2a Study of IMM-1-104 in Participants With Advanced or Metastatic Solid Tumors",
@@ -5378,26 +5408,6 @@
 "completion": "2028-06",
 "has_results": false,
 "enrollment": 209
-},
-"NCT04994717": {
-"nct": "NCT04994717",
-"title": "Study Comparing Blinatumomab Alternating With Low-intensity Chemotherapy Versus Standard of Care Chemotherapy for Older Adults With Newly Diagnosed Philadelphia-negative B-cell Precursor Acute Lymphoblastic Leukemia",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-07",
-"primary_completion": "2029-09-07",
-"completion": "2031-06-30",
-"has_results": false,
-"enrollment": 303
-},
-"NCT05568095": {
-"nct": "NCT05568095",
-"title": "A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Cancer That Cannot be Removed With Surgery That Has Spread to Other Parts of the Body",
-"status": "COMPLETED",
-"updated": "2026-09-03",
-"primary_completion": "2026-08-28",
-"completion": "2026-08-28",
-"has_results": false,
-"enrollment": 1040
 },
 "NCT05379595": {
 "nct": "NCT05379595",
@@ -5439,15 +5449,15 @@
 "has_results": false,
 "enrollment": 184
 },
-"NCT04988815": {
-"nct": "NCT04988815",
-"title": "Ropeginterferon Alfa 2b for Early Myelofibrosis",
-"status": "UNKNOWN",
-"updated": "2022-10-06",
-"primary_completion": "2025-07-31",
-"completion": "2025-12-31",
+"NCT05870319": {
+"nct": "NCT05870319",
+"title": "A Phase III Study of SKB264 for EGFR Mutant NSCLC Patients",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-03",
+"primary_completion": "2024-07-11",
+"completion": "2027-12-31",
 "has_results": false,
-"enrollment": 50
+"enrollment": 376
 },
 "NCT05214482": {
 "nct": "NCT05214482",
@@ -5529,16 +5539,6 @@
 "has_results": false,
 "enrollment": 549
 },
-"NCT05043090": {
-"nct": "NCT05043090",
-"title": "Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-10-21",
-"primary_completion": "2025-12-31",
-"completion": "2027-02-01",
-"has_results": false,
-"enrollment": 148
-},
 "NCT05371093": {
 "nct": "NCT05371093",
 "title": "Study of Axicabtagene Ciloleucel Versus Standard of Care Therapy in Participants With Relapsed/Refractory Follicular Lymphoma",
@@ -5589,6 +5589,16 @@
 "has_results": false,
 "enrollment": 607
 },
+"NCT05936359": {
+"nct": "NCT05936359",
+"title": "A Study to Evaluate INCA033989 Administered as a Monotherapy or in Combination With Ruxolitinib in Participants With Myeloproliferative Neoplasms",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-08-10",
+"primary_completion": "2028-02-29",
+"completion": "2028-02-29",
+"has_results": false,
+"enrollment": 160
+},
 "NCT05153239": {
 "nct": "NCT05153239",
 "title": "Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell Lung Cancer (LAGOON)",
@@ -5598,6 +5608,16 @@
 "completion": "2026-04-10",
 "has_results": false,
 "enrollment": 705
+},
+"NCT05396885": {
+"nct": "NCT05396885",
+"title": "Study of Anitocabtagene-autoleucel in Relapsed or Refractory Multiple Myeloma (iMMagine-1)",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-02-11",
+"primary_completion": "2026-12",
+"completion": "2026-12",
+"has_results": false,
+"enrollment": 136
 },
 "NCT05201547": {
 "nct": "NCT05201547",
@@ -5629,16 +5649,6 @@
 "has_results": false,
 "enrollment": 1875
 },
-"NCT05048797": {
-"nct": "NCT05048797",
-"title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-28",
-"primary_completion": "2026-06-09",
-"completion": "2027-07-30",
-"has_results": false,
-"enrollment": 454
-},
 "NCT05458219": {
 "nct": "NCT05458219",
 "title": "A First-in-human Study of IBI343 in Subjects With Locally Advanced Unresectable or Metastatic Solid Tumors",
@@ -5658,6 +5668,16 @@
 "completion": "2027-06-30",
 "has_results": true,
 "enrollment": 418
+},
+"NCT05913570": {
+"nct": "NCT05913570",
+"title": "Cadonilimab as Neoadjuvant Therapy in Resectable Stage II-III MSI-H/dMMR Colorectal Cancer",
+"status": "UNKNOWN",
+"updated": "2023-06-22",
+"primary_completion": "2023-12-20",
+"completion": "2023-12-20",
+"has_results": false,
+"enrollment": 22
 },
 "NCT05083169": {
 "nct": "NCT05083169",
@@ -5709,26 +5729,6 @@
 "has_results": false,
 "enrollment": 220
 },
-"NCT05020236": {
-"nct": "NCT05020236",
-"title": "A Study to Learn About the Study Medicine Elranatamab Alone and With Daratumumab in People With Multiple Myeloma Who Have Received Other Treatments",
-"status": "RECRUITING",
-"updated": "2026-08-24",
-"primary_completion": "2026-02-26",
-"completion": "2027-05-31",
-"has_results": false,
-"enrollment": 893
-},
-"NCT05329766": {
-"nct": "NCT05329766",
-"title": "A Safety and Efficacy Study of Treatment Combinations With and Without Chemotherapy in Adult Participants With Advanced Upper Gastrointestinal Tract Malignancies",
-"status": "COMPLETED",
-"updated": "2026-10-26",
-"primary_completion": "2026-09-07",
-"completion": "2026-09-07",
-"has_results": false,
-"enrollment": 332
-},
 "NCT05257083": {
 "nct": "NCT05257083",
 "title": "A Study of Daratumumab, Bortezomib, Lenalidomide and Dexamethasone (DVRd) Followed by Ciltacabtagene Autoleucel Versus Daratumumab, Bortezomib, Lenalidomide and Dexamethasone (DVRd) Followed by Autologous Stem Cell Transplant (ASCT) in Participants With Newly Diagnosed Multiple Myeloma",
@@ -5738,16 +5738,6 @@
 "completion": "2040-08",
 "has_results": false,
 "enrollment": 759
-},
-"NCT04988295": {
-"nct": "NCT04988295",
-"title": "A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Mutated Locally Advanced or Metastatic Non- Small Cell Lung Cancer After Osimertinib Failure",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-21",
-"primary_completion": "2023-07-10",
-"completion": "2028-07-03",
-"has_results": true,
-"enrollment": 776
 },
 "NCT05152147": {
 "nct": "NCT05152147",
@@ -5939,15 +5929,15 @@
 "has_results": false,
 "enrollment": 636
 },
-"NCT04995523": {
-"nct": "NCT04995523",
-"title": "A Study of AZD2936 Anti-TIGIT/Anti-PD-1 Bispecific Antibody in Participants With Advanced or Metastatic NSCLC",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-28",
-"primary_completion": "2028-06-01",
-"completion": "2028-06-01",
+"NCT05826535": {
+"nct": "NCT05826535",
+"title": "Study of Rondecabtagene Autoleucel in Aggressive Large B-Cell Lymphoma",
+"status": "RECRUITING",
+"updated": "2026-08-25",
+"primary_completion": "2028-12-31",
+"completion": "2031-06-30",
 "has_results": false,
-"enrollment": 212
+"enrollment": 270
 },
 "NCT05382442": {
 "nct": "NCT05382442",
@@ -5958,6 +5948,16 @@
 "completion": "2028-12-30",
 "has_results": false,
 "enrollment": 254
+},
+"NCT05933577": {
+"nct": "NCT05933577",
+"title": "A Clinical Study of Intismeran Autogene (V940) Plus Pembrolizumab in People With High-Risk Melanoma (V940-001)",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2025-09-24",
+"primary_completion": "2029-10-26",
+"completion": "2030-09-26",
+"has_results": false,
+"enrollment": 1089
 },
 "NCT05099172": {
 "nct": "NCT05099172",
@@ -6009,26 +6009,6 @@
 "has_results": false,
 "enrollment": 1310
 },
-"NCT05899608": {
-"nct": "NCT05899608",
-"title": "Clinical Study of Ivonescimab for First-line Treatment of Metastatic NSCLC Patients",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-11",
-"primary_completion": "2028-12-31",
-"completion": "2029-12-31",
-"has_results": false,
-"enrollment": 1600
-},
-"NCT05844150": {
-"nct": "NCT05844150",
-"title": "A Study of PM8002 (Anti-PD-L1/VEGF) in Combination With Chemotherapy in Patients With ES-SCLC",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2025-03-12",
-"primary_completion": "2024-05-10",
-"completion": "2025-12",
-"has_results": false,
-"enrollment": 50
-},
 "NCT06743126": {
 "nct": "NCT06743126",
 "title": "SUPRAME-ACTengine® IMA203 vs. Investigator's Choice of Treatment in Previously Treated, Unresectable or Metastatic Cutaneous Melanoma",
@@ -6068,6 +6048,16 @@
 "completion": "2028-06-15",
 "has_results": false,
 "enrollment": 686
+},
+"NCT06824467": {
+"nct": "NCT06824467",
+"title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
+"status": "RECRUITING",
+"updated": "2026-12-28",
+"primary_completion": "2029-04-27",
+"completion": "2032-11-09",
+"has_results": false,
+"enrollment": 770
 },
 "NCT06051409": {
 "nct": "NCT06051409",
@@ -6219,16 +6209,6 @@
 "has_results": false,
 "enrollment": 621
 },
-"NCT05911295": {
-"nct": "NCT05911295",
-"title": "Disitamab Vedotin With Pembrolizumab vs Chemotherapy in Previously Untreated Urothelial Cancer Expressing HER2",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-07-22",
-"primary_completion": "2027-01-29",
-"completion": "2029-04-30",
-"has_results": false,
-"enrollment": 412
-},
 "NCT06312137": {
 "nct": "NCT06312137",
 "title": "A Study to Assess Efficacy and Safety of Pembrolizumab With or Without Sacituzumab Tirumotecan (MK- 2870) in Adult Participants With Resectable Non Small Cell Lung Cancer (NSCLC) Not Achieving Pathological Complete Response (pCR) (MK-2870-019)",
@@ -6238,6 +6218,16 @@
 "completion": "2034-10-23",
 "has_results": false,
 "enrollment": 780
+},
+"NCT05973773": {
+"nct": "NCT05973773",
+"title": "REZILIENT3 (REsearching ZIpaLertinib In Egfr Non-small Cell Lung Cancer Tumors)",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-11-03",
+"primary_completion": "2027-05-27",
+"completion": "2027-05-27",
+"has_results": false,
+"enrollment": 285
 },
 "NCT06717347": {
 "nct": "NCT06717347",
@@ -6268,6 +6258,26 @@
 "completion": "2032-01-20",
 "has_results": false,
 "enrollment": 1000
+},
+"NCT06846671": {
+"nct": "NCT06846671",
+"title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+"status": "RECRUITING",
+"updated": "2026-12-22",
+"primary_completion": "2028-05-15",
+"completion": "2030-02-14",
+"has_results": false,
+"enrollment": 250
+},
+"NCT06001255": {
+"nct": "NCT06001255",
+"title": "ARTEMIS-003: HS-20093 in Patients With Metastatic Castrate-resistant Prostate Cancer (mCRPC) and Advanced Solid Tumors",
+"status": "UNKNOWN",
+"updated": "2024-08-20",
+"primary_completion": "2024-12-31",
+"completion": "2025-12-31",
+"has_results": false,
+"enrollment": 120
 },
 "NCT06073821": {
 "nct": "NCT06073821",
@@ -6338,16 +6348,6 @@
 "completion": "2032-03-30",
 "has_results": false,
 "enrollment": 300
-},
-"NCT05870319": {
-"nct": "NCT05870319",
-"title": "A Phase III Study of SKB264 for EGFR Mutant NSCLC Patients",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-12-03",
-"primary_completion": "2024-07-11",
-"completion": "2027-12-31",
-"has_results": false,
-"enrollment": 376
 },
 "NCT06691984": {
 "nct": "NCT06691984",
@@ -6449,6 +6449,16 @@
 "has_results": false,
 "enrollment": 868
 },
+"NCT06819007": {
+"nct": "NCT06819007",
+"title": "Study of Trastuzumab Deruxtecan With Bevacizumab Versus Bevacizumab Monotherapy for First-line Maintenance in HER2-Expressing Ovarian Cancer (DESTINY-Ovarian01)",
+"status": "RECRUITING",
+"updated": "2026-12-03",
+"primary_completion": "2028-11-01",
+"completion": "2032-01-31",
+"has_results": false,
+"enrollment": 582
+},
 "NCT06423911": {
 "nct": "NCT06423911",
 "title": "Study of Olverembatinib (HQP1351) in Patients With CML-CP",
@@ -6458,16 +6468,6 @@
 "completion": "2028-07-10",
 "has_results": false,
 "enrollment": 333
-},
-"NCT05936359": {
-"nct": "NCT05936359",
-"title": "A Study to Evaluate INCA033989 Administered as a Monotherapy or in Combination With Ruxolitinib in Participants With Myeloproliferative Neoplasms",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2026-08-10",
-"primary_completion": "2028-02-29",
-"completion": "2028-02-29",
-"has_results": false,
-"enrollment": 160
 },
 "NCT06764485": {
 "nct": "NCT06764485",
@@ -6528,16 +6528,6 @@
 "completion": "2028-03",
 "has_results": false,
 "enrollment": 450
-},
-"NCT05913570": {
-"nct": "NCT05913570",
-"title": "Cadonilimab as Neoadjuvant Therapy in Resectable Stage II-III MSI-H/dMMR Colorectal Cancer",
-"status": "UNKNOWN",
-"updated": "2023-06-22",
-"primary_completion": "2023-12-20",
-"completion": "2023-12-20",
-"has_results": false,
-"enrollment": 22
 },
 "NCT06641414": {
 "nct": "NCT06641414",
@@ -6649,6 +6639,16 @@
 "has_results": false,
 "enrollment": 450
 },
+"NCT06111235": {
+"nct": "NCT06111235",
+"title": "A Study of Adjuvant Cretostimogene Grenadenorepvec for Treatment of Intermediate Risk NMIBC Following TURBT",
+"status": "ACTIVE_NOT_RECRUITING",
+"updated": "2026-12-28",
+"primary_completion": "2026-10-26",
+"completion": "2029-02",
+"has_results": false,
+"enrollment": 367
+},
 "NCT06486441": {
 "nct": "NCT06486441",
 "title": "Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Participants With Endometrial Cancer After Platinum-Based Chemotherapy and Immunotherapy (ASCENT-GYN-01/GOG-3104/ENGOT-en26)",
@@ -6728,6 +6728,16 @@
 "completion": "2029-12-31",
 "has_results": false,
 "enrollment": 420
+},
+"NCT06841354": {
+"nct": "NCT06841354",
+"title": "A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negative Breast Cancer (MK-2870-011/TroFuse-011)",
+"status": "RECRUITING",
+"updated": "2026-12-28",
+"primary_completion": "2030-05-18",
+"completion": "2030-05-18",
+"has_results": false,
+"enrollment": 1000
 },
 "NCT06760637": {
 "nct": "NCT06760637",
@@ -6929,16 +6939,6 @@
 "has_results": false,
 "enrollment": 840
 },
-"NCT05933577": {
-"nct": "NCT05933577",
-"title": "A Clinical Study of Intismeran Autogene (V940) Plus Pembrolizumab in People With High-Risk Melanoma (V940-001)",
-"status": "ACTIVE_NOT_RECRUITING",
-"updated": "2025-09-24",
-"primary_completion": "2029-10-26",
-"completion": "2030-09-26",
-"has_results": false,
-"enrollment": 1089
-},
 "NCT06152575": {
 "nct": "NCT06152575",
 "title": "MagnetisMM-32: A Study to Learn About the Study Medicine Called Elranatamab in People With Multiple Myeloma (MM) That Has Come Back After Taking Other Treatments (Including Prior Treatment With an Anti-CD38 Antibody and Lenalidomide)",
@@ -7039,16 +7039,6 @@
 "has_results": false,
 "enrollment": 408
 },
-"NCT06824467": {
-"nct": "NCT06824467",
-"title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
-"status": "RECRUITING",
-"updated": "2026-12-28",
-"primary_completion": "2029-04-27",
-"completion": "2032-11-09",
-"has_results": false,
-"enrollment": 770
-},
 "NCT07585266": {
 "nct": "NCT07585266",
 "title": "A Study to Investigate Velzatinib Compared With Imatinib in Adult Participants With Previously Untreated Metastatic and/or Unresectable Gastrointestinal Stromal Tumors (StrateGIST Frontline)",
@@ -7058,6 +7048,16 @@
 "completion": "2032-09-28",
 "has_results": false,
 "enrollment": 800
+},
+"NCT08017503": {
+"nct": "NCT08017503",
+"title": "Study to Assess the Efficacy and Safety of Rina-S Plus Pembrolizumab Versus Chemotherapy Plus Pembrolizumab for First-line (1L) Treatment of Participants With Primary Advanced or Recurrent Proficient Mismatch Repair (pMMR) Endometrial Cancer (EC)",
+"status": "NOT_YET_RECRUITING",
+"updated": "2026-12-29",
+"primary_completion": "2032-02",
+"completion": "2032-05",
+"has_results": false,
+"enrollment": 700
 },
 "NCT06860971": {
 "nct": "NCT06860971",
@@ -7089,6 +7089,16 @@
 "has_results": false,
 "enrollment": 875
 },
+"NCT07988006": {
+"nct": "NCT07988006",
+"title": "EMBOLD Prostate-304: A Study of Risvutatug Rezetecan Versus Docetaxel in Participants With Metastatic, Chemo-naïve Androgen Pathway Modulator-resistant Prostate Cancer (Previously Known as mCRPC)",
+"status": "NOT_YET_RECRUITING",
+"updated": "2026-12-11",
+"primary_completion": "2029-11-13",
+"completion": "2030-08-16",
+"has_results": false,
+"enrollment": 960
+},
 "NCT07623200": {
 "nct": "NCT07623200",
 "title": "A Phase 3 Study of INCA033989 Versus Best Available Therapy in Participants With Essential Thrombocythemia",
@@ -7108,6 +7118,16 @@
 "completion": "2031-01",
 "has_results": false,
 "enrollment": 250
+},
+"NCT07020221": {
+"nct": "NCT07020221",
+"title": "A Phase 1/2 Study of VS-7375 in Patients With KRAS G12D-Mutated Solid Tumors",
+"status": "RECRUITING",
+"updated": "2026-11-25",
+"primary_completion": "2028-12",
+"completion": "2028-12",
+"has_results": false,
+"enrollment": 616
 },
 "NCT07225946": {
 "nct": "NCT07225946",
@@ -7168,16 +7188,6 @@
 "completion": "2029-02",
 "has_results": false,
 "enrollment": 570
-},
-"NCT06846671": {
-"nct": "NCT06846671",
-"title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
-"status": "RECRUITING",
-"updated": "2026-12-22",
-"primary_completion": "2028-05-15",
-"completion": "2030-02-14",
-"has_results": false,
-"enrollment": 250
 },
 "NCT06881784": {
 "nct": "NCT06881784",
@@ -7249,6 +7259,16 @@
 "has_results": false,
 "enrollment": 9
 },
+"NCT07961603": {
+"nct": "NCT07961603",
+"title": "Randomized Phase 3 Study of Casdatifan, Nivolumab, and Ipilimumab Versus Nivolumab and Ipilimumab in Patients With Previously Untreated Advanced Clear Cell Renal Cell Carcinoma",
+"status": "NOT_YET_RECRUITING",
+"updated": "2026-11-27",
+"primary_completion": "2029-11",
+"completion": "2034-05",
+"has_results": false,
+"enrollment": 660
+},
 "NCT07276399": {
 "nct": "NCT07276399",
 "title": "A Study of Amivantamab in Addition to Standard of Care Agents (SOC) Compared With SOC Alone in Participants With Recurrent/Metastatic Head and Neck Cancer",
@@ -7268,6 +7288,16 @@
 "completion": "2030-07-22",
 "has_results": false,
 "enrollment": 450
+},
+"NCT07908537": {
+"nct": "NCT07908537",
+"title": "A Clinical Trial of Gocatamig (MK-6070) With Durvalumab in Participants With Small Cell Lung Cancer (MK-6070-004)",
+"status": "NOT_YET_RECRUITING",
+"updated": "2026-11-23",
+"primary_completion": "2031-12-08",
+"completion": "2036-03-10",
+"has_results": false,
+"enrollment": 564
 },
 "NCT07522073": {
 "nct": "NCT07522073",
@@ -7289,6 +7319,26 @@
 "has_results": false,
 "enrollment": 374
 },
+"NCT07977190": {
+"nct": "NCT07977190",
+"title": "A Phase 3 Trial Comparing Ramantamig-D Versus DVRd + HDT + ASCT + DR in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (TRIlogy-6)",
+"status": "NOT_YET_RECRUITING",
+"updated": "2026-12-11",
+"primary_completion": "2037-01-11",
+"completion": "2037-01-11",
+"has_results": false,
+"enrollment": 1000
+},
+"NCT07188558": {
+"nct": "NCT07188558",
+"title": "A Study to Investigate Ronde-cel Versus Investigator's Choice CD19 CAR T-Cell Therapy",
+"status": "RECRUITING",
+"updated": "2026-11-04",
+"primary_completion": "2029-12",
+"completion": "2032-01",
+"has_results": false,
+"enrollment": 400
+},
 "NCT07357727": {
 "nct": "NCT07357727",
 "title": "A Phase 3 Study of Pelabresib (DAK539) and Ruxolitinib in Myelofibrosis (MF)",
@@ -7308,16 +7358,6 @@
 "completion": "2029-05-30",
 "has_results": false,
 "enrollment": 600
-},
-"NCT06819007": {
-"nct": "NCT06819007",
-"title": "Study of Trastuzumab Deruxtecan With Bevacizumab Versus Bevacizumab Monotherapy for First-line Maintenance in HER2-Expressing Ovarian Cancer (DESTINY-Ovarian01)",
-"status": "RECRUITING",
-"updated": "2026-12-03",
-"primary_completion": "2028-11-01",
-"completion": "2032-01-31",
-"has_results": false,
-"enrollment": 582
 },
 "NCT07164443": {
 "nct": "NCT07164443",
@@ -7379,6 +7419,16 @@
 "has_results": false,
 "enrollment": 680
 },
+"NCT07905183": {
+"nct": "NCT07905183",
+"title": "A Study of ELVN-001 Versus Investigator-Selected TKI, in CP-CML Previously Treated With One or More TKIs",
+"status": "RECRUITING",
+"updated": "2026-11-18",
+"primary_completion": "2028-12-31",
+"completion": "2033-07",
+"has_results": false,
+"enrollment": 450
+},
 "NCT06855277": {
 "nct": "NCT06855277",
 "title": "Study Comparing AAA817+ARPI Versus Standard of Care in Adult Participants With PSMA-positive mCRPC",
@@ -7418,6 +7468,16 @@
 "completion": "2029-03",
 "has_results": false,
 "enrollment": 227
+},
+"NCT07963059": {
+"nct": "NCT07963059",
+"title": "A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma",
+"status": "RECRUITING",
+"updated": "2026-12-29",
+"primary_completion": "2029-03",
+"completion": "2030-06",
+"has_results": false,
+"enrollment": 354
 },
 "NCT06943872": {
 "nct": "NCT06943872",
@@ -7468,6 +7528,16 @@
 "completion": "2033-10-01",
 "has_results": false,
 "enrollment": 300
+},
+"NCT06935409": {
+"nct": "NCT06935409",
+"title": "Study of HS-20093 Versus Gemcitabine in Combination With Docetaxel in Treatment of Osteosarcoma After Previous Second-line Treatment Failure",
+"status": "COMPLETED",
+"updated": "2026-10-19",
+"primary_completion": "2026-06-17",
+"completion": "2026-09-07",
+"has_results": false,
+"enrollment": 122
 },
 "NCT07252232": {
 "nct": "NCT07252232",
@@ -7529,15 +7599,15 @@
 "has_results": false,
 "enrollment": 492
 },
-"NCT06841354": {
-"nct": "NCT06841354",
-"title": "A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negative Breast Cancer (MK-2870-011/TroFuse-011)",
-"status": "RECRUITING",
-"updated": "2026-12-28",
-"primary_completion": "2030-05-18",
-"completion": "2030-05-18",
+"NCT07911553": {
+"nct": "NCT07911553",
+"title": "A Study to Evaluate Surovatamig Combined With R-CHOP in Participants of 18 to < 80 Years of Age With Previously Untreated Large B-cell Lymphoma With IPI Score 2 to 5",
+"status": "NOT_YET_RECRUITING",
+"updated": "2026-11-02",
+"primary_completion": "2030-09-02",
+"completion": "2032-09-01",
 "has_results": false,
-"enrollment": 1000
+"enrollment": 1200
 },
 "NCT07011719": {
 "nct": "NCT07011719",
@@ -7568,6 +7638,16 @@
 "completion": "2027-06-30",
 "has_results": false,
 "enrollment": 37
+},
+"NCT07903272": {
+"nct": "NCT07903272",
+"title": "A Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible",
+"status": "RECRUITING",
+"updated": "2026-12-18",
+"primary_completion": "2037-01-11",
+"completion": "2037-01-11",
+"has_results": false,
+"enrollment": 1000
 },
 "NCT07321652": {
 "nct": "NCT07321652",
